@@ -54,10 +54,10 @@ A is a four-hidden-layer coordinate MLP. B blends the signed distances to 16 ori
 $$
 h_{\mathrm{C1}}(d)=\exp(-\lambda d^2),\qquad
 h_{\mathrm{C2}}(d)=\frac{1}{1+\lambda d^2},\qquad
-\lambda=\operatorname{softplus}(\beta).
+\lambda=\log(1+e^{\beta}).
 $$
 
-A single scalar per fitted mixture starts at $\beta=0$. The implementation adds the log of the factor to each attention score. C2 decays more slowly at a common scale. The [models](src/models.py) and [forward checks](scripts/check_models.py) show the two equivalent formulations.
+Each mixture learns one scalar $\beta$, initialized at zero, and uses its softplus as the distance scale $\lambda$. The implementation adds the log of the factor to each attention score. C2 decays more slowly at a common scale. The [models](src/models.py) and [forward checks](scripts/check_models.py) show the two equivalent formulations.
 
 **Evaluation.** Uniform selects the 8,192 box samples. Near selects every test query with absolute ground-truth SDF at most 0.02. Inside selects negative targets. These groups overlap. We average the per-object errors within each category and then average the four category means. Relative reduction is 100 times one minus the ratio of these means. The additional paired columns in the CSV average the individual percentage changes separately.
 
