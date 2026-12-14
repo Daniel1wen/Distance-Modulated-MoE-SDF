@@ -1,0 +1,30 @@
+% Values from results/report_k16_4x3/by_object.csv, scaled by 1e6.
+\begin{table*}[htbp]
+\centering
+\small
+\caption{Test MSE ($10^{-6}$) by shape. Each block uses the same held-out queries for all models. Bowl IDs use the first eight characters of the ShapeNet model IDs.}
+\label{tab:shape}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{Overall} & \multicolumn{4}{c}{Near surface} \\
+\cmidrule(lr){3-6}\cmidrule(l){7-10}
+Class & ID & A & B & C1 & C2 & A & B & C1 & C2 \\
+\midrule
+Helical & 55039 & 3.7298 & 3.0829 & 3.1068 & 2.8024 & 3.0654 & 2.3858 & 2.4431 & 2.2882 \\
+ & 200081 & 9.4825 & 9.3044 & 9.3496 & 9.2662 & 12.8825 & 12.9685 & 12.8212 & 12.6594 \\
+ & 135059 & 5.4063 & 6.4723 & 5.8103 & 5.1343 & 8.7293 & 10.1606 & 9.5929 & 8.6013 \\
+\addlinespace[2pt]
+Gear & 462520 & 13.0613 & 12.7691 & 13.1023 & 13.0861 & 19.9809 & 20.0727 & 20.3929 & 20.3691 \\
+ & 55559 & 16.3524 & 17.3609 & 15.2071 & 12.0400 & 16.7595 & 16.9168 & 15.1559 & 11.8694 \\
+ & 48417 & 29.0814 & 28.6286 & 26.3030 & 23.9225 & 34.5462 & 33.9385 & 30.6507 & 27.7024 \\
+\addlinespace[2pt]
+Bowl & 11547e8d & 1.0680 & 1.0114 & 1.0774 & 0.9809 & 0.7045 & 0.8353 & 0.7964 & 0.8251 \\
+ & 12ddb183 & 1.8720 & 2.2330 & 1.9468 & 1.9147 & 1.6308 & 2.4144 & 2.1359 & 1.9814 \\
+ & 1b4d7803 & 1.4127 & 1.2086 & 1.1737 & 1.1909 & 1.0989 & 0.9592 & 0.9954 & 0.9215 \\
+\addlinespace[2pt]
+Animal & 37384 & 4.0195 & 5.4599 & 4.3098 & 4.4806 & 3.4059 & 4.4342 & 3.5577 & 3.6334 \\
+ & 76947 & 4.2212 & 4.3843 & 4.8727 & 4.3831 & 3.7766 & 4.2639 & 5.1570 & 4.6065 \\
+ & 69930 & 10.8069 & 10.5412 & 9.5720 & 9.1312 & 12.4856 & 11.1432 & 10.3986 & 9.6904 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,16 @@
+\begin{table}[t]
+  \centering
+  \small
+  \caption{Mean test SDF error (MSE in $10^{-6}$) across four equally weighted categories. Uniform denotes box samples, Near uses $|s|\leq 0.02$, and Inside uses $s<0$. Bold marks the lowest error per column.}
+  \label{tab:sdf-main}
+  \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    Model & Overall & Uniform & Near & Inside \\
+    \midrule
+    A & 8.3762 & 5.2136 & 9.9222 & 11.1075 \\
+    B & 8.5380 & 5.2868 & 10.0411 & 11.8306 \\
+    C1 & 7.9860 & 4.8951 & 9.5081 & 10.7766 \\
+    C2 & \textbf{7.3611} & \textbf{4.5184} & \textbf{8.7623} & \textbf{9.9173} \\
+    \bottomrule
+  \end{tabular*}
+\end{table}

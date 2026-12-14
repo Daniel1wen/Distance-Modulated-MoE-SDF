@@ -1,0 +1,27 @@
+% Analytic functions of scaled squared distance, before attention normalization.
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+ width=.97\columnwidth,height=.70\columnwidth,
+ xmin=0,xmax=5,ymin=0,ymax=1.03,
+ xlabel={Scaled squared distance $z=\lambda d^2$},
+ ylabel={Spatial factor $h$},
+ xtick={0,1,2,3,4,5},ytick={0,.25,.50,.75,1},
+ tick label style={font=\footnotesize},label style={font=\small},
+ axis lines=left, tick align=outside, clip=false,
+ ymajorgrids,grid style={gray!20},
+ legend style={draw=none,fill=white,font=\footnotesize,at={(.99,.99)},anchor=north east},
+ legend cell align=left,domain=0:5,samples=101,mark=none]
+\addplot[blue!65!black,thick,dashed] {exp(-x)};
+\addlegendentry{C1 \quad $e^{-z}$}
+\addplot[red!72!black,thick] {1/(1+x)};
+\addlegendentry{C2 \quad $1/(1+z)$}
+\draw[gray,densely dotted] (axis cs:1,0) -- (axis cs:1,.5);
+\fill[blue!65!black] (axis cs:1,.367879) circle (1.5pt);
+\fill[red!72!black] (axis cs:1,.5) circle (1.5pt);
+\end{axis}
+\end{tikzpicture}
+\caption{Distance modulation before normalization. At $z=1$, the Gaussian factor is $0.368$ and the rational factor is $0.500$. The curves show the functions at a common scale. Learned attention also depends on content scores and the other anchors.}
+\label{fig:decay}
+\end{figure}

@@ -1,0 +1,7 @@
+# Python 3.11. The table verifier only needs the standard library.
+numpy==1.26.4
+torch==2.8.0
+open3d==0.19.0
+libigl==2.6.3
+scipy>=1.11,<2
+Pillow>=10,<14
